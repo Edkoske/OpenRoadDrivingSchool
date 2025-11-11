@@ -1,0 +1,223 @@
+<!doctype html>
+<html lang="en">
+ <head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Open Road Driving School</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="css/style.css">
+  <script src="/_sdk/element_sdk.js" type="text/javascript"></script>
+ </head>
+ <body><!-- Loading Screen -->
+  <div id="loading-screen">
+   <div class="loader"></div>
+   <div class="loading-text">
+    Loading...
+   </div>
+  </div><!-- Top Bar -->
+  <div id="top-bar" class="w-full py-2 px-6 bg-red-900 text-white">
+   <div class="max-w-7xl mx-auto flex justify-between items-center text-sm">
+    <div class="email-container"><span class="scrolling-email">📧 openroaddrivingschool@gmail.com</span>
+    </div>
+    <div class="flex items-center space-x-2"><span>📞</span> <span id="phone-number">0721 515 643 / 0723 781 851</span>
+    </div>
+   </div>
+  </div><!-- Navigation -->
+  <nav id="navbar" class="w-full py-4 px-6 shadow-md sticky top-0 z-50 bg-white text-gray-800">
+   <div class="max-w-7xl mx-auto flex justify-between items-center">
+    <div class="flex items-center space-x-3">
+     <div class="w-12 h-12 rounded-full flex items-center justify-center font-bold text-xl">
+      🚗
+     </div><span id="school-name" class="text-2xl font-bold text-red-900">Open Road Driving School Londiani</span>
+    </div>
+    <div class="hidden md:flex space-x-8"><a href="#home" class="nav-link font-semibold text-gray-800">Home</a> <a href="#about" class="nav-link font-semibold text-gray-800">About</a> <a href="#services" class="nav-link font-semibold text-gray-800">Courses</a> <a href="#contact" class="nav-link font-semibold text-gray-800">Contact</a>
+    </div><button id="mobile-menu-btn" class="md:hidden flex flex-col space-y-1.5 p-2 text-gray-800"> <span class="block w-6 h-0.5 bg-current"></span> <span class="block w-6 h-0.5 bg-current"></span> <span class="block w-6 h-0.5 bg-current"></span> </button>
+   </div><!-- Mobile Menu -->
+   <div id="mobile-menu" class="hidden md:hidden mt-4 pb-4">
+    <div class="flex flex-col space-y-3"><a href="#home" class="nav-link font-semibold py-2 border-b text-gray-800">Home</a> <a href="#about" class="nav-link font-semibold py-2 border-b text-gray-800">About</a> <a href="#services" class="nav-link font-semibold py-2 border-b text-gray-800">Courses</a> <a href="#contact" class="nav-link font-semibold py-2 text-gray-800">Contact</a>
+    </div>
+   </div>
+  </nav><!-- Hero Section -->
+  <section id="home" class="hero-section min-h-full flex items-center justify-center px-6 py-20">
+   <div class="max-w-4xl text-center text-white">
+    <h1 id="hero-title" class="text-5xl md:text-6xl font-bold mb-6 leading-tight">Learn to Drive with Confidence</h1>
+    <p id="hero-subtitle" class="text-xl md:text-2xl mb-10 opacity-90">Competent instructors certified by NTSA • Training on new NTSA curriculum</p><button id="cta-button" class="btn-primary bg-red-900 px-10 py-4 rounded-lg text-lg font-bold shadow-xl text-white"> Book Your Lesson </button>
+   </div>
+  </section><!-- About Section -->
+  <section id="about" class="py-20 px-6">
+   <div class="max-w-7xl mx-auto">
+    <div class="grid md:grid-cols-2 gap-12 items-center">
+     <div class="about-image rounded-2xl shadow-xl fade-in-left"></div>
+     <div class="fade-in-right">
+      <h2 id="about-title" class="text-4xl font-bold mb-6">Why Choose Open Road Driving School Londiani?</h2>
+      <p id="about-text" class="text-lg mb-6 leading-relaxed">Established in 2025, we provide top-quality driving instruction with NTSA-certified instructors. Our comprehensive program includes both practical and theory lessons following the new NTSA curriculum, ensuring you're fully prepared for the road.</p>
+      <div class="space-y-4">
+       <div class="flex items-start space-x-3"><span class="text-2xl">✓</span>
+        <div>
+         <h3 class="font-bold text-lg">NTSA-Certified Instructors</h3>
+         <p class="opacity-80">Competent instructors certified by NTSA with proven expertise</p>
+        </div>
+       </div>
+       <div class="flex items-start space-x-3"><span class="text-2xl">✓</span>
+        <div>
+         <h3 class="font-bold text-lg">New NTSA Curriculum</h3>
+         <p class="opacity-80">Training follows the latest NTSA curriculum standards</p>
+        </div>
+       </div>
+       <div class="flex items-start space-x-3"><span class="text-2xl">✓</span>
+        <div>
+         <h3 class="font-bold text-lg">Comprehensive Training</h3>
+         <p class="opacity-80">Both practical and theory lessons (theory is compulsory)</p>
+        </div>
+       </div>
+       <div class="flex items-start space-x-3"><span class="text-2xl">✓</span>
+        <div>
+         <h3 class="font-bold text-lg">Convenient Location</h3>
+         <p class="opacity-80">Koigo Building, 1st Floor - Next to Kenra Women Office, KCB Road</p>
+        </div>
+       </div>
+      </div>
+     </div>
+    </div>
+   </div>
+  </section><!-- Services Section -->
+  <section id="services" class="py-20 px-6">
+   <div class="max-w-7xl mx-auto">
+    <h2 id="services-title" class="text-4xl font-bold text-center mb-16 fade-in">Our Courses</h2>
+    <div class="grid md:grid-cols-3 gap-8"><!-- Service 1 -->
+     <div class="service-card rounded-2xl shadow-lg overflow-hidden fade-in" style="transition-delay: 0.1s;">
+      <div class="service-image-1"></div>
+      <div class="p-6">
+       <h3 id="service-1-title" class="text-2xl font-bold mb-3">Complete Driver Training</h3>
+       <p id="service-1-desc" class="opacity-80 mb-4">4-week comprehensive course with practical and theory lessons (theory is compulsory)</p>
+       <div class="text-3xl font-bold mb-4" id="service-1-price">
+        Ksh 20,500/-
+       </div><button class="service-learn-more font-semibold hover:underline" data-service="1">Learn More →</button>
+      </div>
+     </div><!-- Service 2 -->
+     <div class="service-card rounded-2xl shadow-lg overflow-hidden fade-in" style="transition-delay: 0.2s;">
+      <div class="service-image-2"></div>
+      <div class="p-6">
+       <h3 id="service-2-title" class="text-2xl font-bold mb-3">Refresher Classes</h3>
+       <p id="service-2-desc" class="opacity-80 mb-4">Perfect for licensed drivers who want to improve their skills and confidence</p>
+       <div class="text-3xl font-bold mb-4" id="service-2-price">
+        Ksh 5,000/- per week
+       </div><button class="service-learn-more font-semibold hover:underline" data-service="2">Learn More →</button>
+      </div>
+     </div><!-- Service 3 -->
+     <div class="service-card rounded-2xl shadow-lg overflow-hidden fade-in" style="transition-delay: 0.3s;">
+      <div class="service-image-3"></div>
+      <div class="p-6">
+       <h3 id="service-3-title" class="text-2xl font-bold mb-3">Endorsement Classes</h3>
+       <p id="service-3-desc" class="opacity-80 mb-4">Upgrade your license category with our specialized endorsement training</p>
+       <div class="text-3xl font-bold mb-4" id="service-3-price">
+        Ksh 10,000/-
+       </div><button class="service-learn-more font-semibold hover:underline" data-service="3">Learn More →</button>
+      </div>
+     </div>
+    </div>
+   </div>
+  </section><!-- Contact Section -->
+  <section id="contact" class="contact-bg py-20 px-6 text-white">
+   <div class="max-w-4xl mx-auto text-center">
+    <h2 id="contact-title" class="text-4xl md:text-5xl font-bold mb-6">Ready to Get Started?</h2>
+    <p id="contact-subtitle" class="text-xl mb-10 opacity-90">Visit us at Koigo Building, 1st Floor (Next to Kenra Women Office, KCB Road)</p>
+    <div class="grid md:grid-cols-2 gap-8 mb-10">
+     <div class="bg-white bg-opacity-10 backdrop-blur-sm p-8 rounded-2xl">
+      <div class="text-4xl mb-4">
+       📞
+      </div>
+      <h3 class="text-xl font-bold mb-2">Call Us</h3>
+      <p class="text-lg">0721 515 643</p>
+      <p class="text-lg">0723 781 851</p>
+     </div>
+     <div class="bg-white bg-opacity-10 backdrop-blur-sm p-8 rounded-2xl">
+      <div class="text-4xl mb-4">
+       📧
+      </div>
+      <h3 class="text-xl font-bold mb-2">Email Us</h3>
+      <p class="text-lg">openroaddrivingschool@gmail.com</p>
+     </div>
+    </div><button class="bg-white text-red-900 px-10 py-4 rounded-lg text-lg font-bold shadow-xl hover:scale-105 transition-transform"> Schedule a Lesson </button>
+   </div>
+  </section><!-- Course Details Modal -->
+  <div id="course-modal" class="modal">
+   <div class="modal-content"><span class="close-modal" id="close-course-modal">×</span>
+    <h2 id="course-modal-title" class="text-3xl font-bold mb-4">Course Details</h2>
+    <div id="course-modal-content" class="mb-6">
+     <p class="text-lg mb-4" id="course-modal-description"></p>
+     <div class="bg-gray-100 p-6 rounded-lg mb-4">
+      <h3 class="font-bold text-xl mb-3">What's Included:</h3>
+      <ul id="course-modal-features" class="space-y-2"></ul>
+     </div>
+     <div class="text-4xl font-bold mb-4" id="course-modal-price"></div>
+    </div><button id="course-modal-book" class="w-full bg-red-900 py-4 rounded-lg text-white font-bold text-lg hover:scale-105 transition-transform"> Book This Course </button>
+   </div>
+  </div><!-- Booking Modal -->
+  <div id="booking-modal" class="modal">
+   <div class="modal-content"><span class="close-modal" id="close-modal">×</span>
+    <h2 class="text-3xl font-bold mb-6">Book Your Driving Lesson</h2>
+    <form id="booking-form">
+     <div class="mb-4"><label for="student-name" class="block font-semibold mb-2">Full Name</label> <input type="text" id="student-name" required class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-red-500">
+     </div>
+     <div class="mb-4"><label for="student-email" class="block font-semibold mb-2">Email</label> <input type="email" id="student-email" required class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-red-500">
+     </div>
+     <div class="mb-4"><label for="student-phone" class="block font-semibold mb-2">Phone Number</label> <input type="tel" id="student-phone" required class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-red-500">
+     </div>
+     <div class="mb-4"><label for="course-type" class="block font-semibold mb-2">Course Type</label> <select id="course-type" required class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-red-500"> <option value="">Select a course</option> <option value="beginner">Complete Driver Training</option> <option value="road-test">Refresher Classes</option> <option value="defensive">Endorsement Classes</option> </select>
+     </div>
+     <div class="mb-4"><label for="preferred-date" class="block font-semibold mb-2">Preferred Date</label> <input type="date" id="preferred-date" required class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-red-500">
+     </div>
+     <div class="mb-6"><label for="message" class="block font-semibold mb-2">Additional Notes</label> <textarea id="message" rows="3" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-red-500"></textarea>
+     </div><button type="submit" id="submit-booking" class="w-full bg-red-900 py-4 rounded-lg text-white font-bold text-lg hover:scale-105 transition-transform"> Submit Booking Request </button>
+    </form>
+    <div id="success-message" class="hidden mt-6 p-4 bg-green-100 text-green-800 rounded-lg text-center">
+     <p class="font-bold">✓ Booking Request Submitted!</p>
+     <p class="text-sm mt-2">We'll contact you shortly to confirm your lesson.</p>
+    </div>
+   </div>
+  </div><!-- Footer -->
+  <footer class="py-8 px-6 bg-red-900 text-white">
+   <div class="max-w-7xl mx-auto">
+    <div class="grid md:grid-cols-3 gap-8 mb-8">
+     <div>
+      <h3 id="footer-school-name" class="font-bold text-lg mb-4">Open Road Driving School Londiani</h3>
+      <p class="opacity-70 mb-4">Your trusted partner in driver education since 2004</p>
+      <div class="flex space-x-4"><a href="https://facebook.com" target="_blank" rel="noopener noreferrer" class="w-10 h-10 rounded-full bg-white bg-opacity-10 flex items-center justify-center hover:bg-opacity-20 transition-all">
+        <svg class="w-5 h-5" fill="currentColor" viewbox="0 0 24 24">
+         <path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z" />
+        </svg></a> <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" class="w-10 h-10 rounded-full bg-white bg-opacity-10 flex items-center justify-center hover:bg-opacity-20 transition-all">
+        <svg class="w-5 h-5" fill="currentColor" viewbox="0 0 24 24">
+         <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z" />
+        </svg></a> <a href="https://x.com" target="_blank" rel="noopener noreferrer" class="w-10 h-10 rounded-full bg-white bg-opacity-10 flex items-center justify-center hover:bg-opacity-20 transition-all">
+        <svg class="w-5 h-5" fill="currentColor" viewbox="0 0 24 24">
+         <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z" />
+        </svg></a> <a href="https://youtube.com" target="_blank" rel="noopener noreferrer" class="w-10 h-10 rounded-full bg-white bg-opacity-10 flex items-center justify-center hover:bg-opacity-20 transition-all">
+        <svg class="w-5 h-5" fill="currentColor" viewbox="0 0 24 24">
+         <path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z" />
+        </svg></a>
+      </div>
+     </div>
+     <div>
+      <h3 class="font-bold text-lg mb-4">Quick Links</h3>
+      <div class="space-y-2"><a href="#home" class="block opacity-70 hover:opacity-100">Home</a> <a href="#about" class="block opacity-70 hover:opacity-100">About</a> <a href="#services" class="block opacity-70 hover:opacity-100">Courses</a> <a href="#contact" class="block opacity-70 hover:opacity-100">Contact</a>
+      </div>
+     </div>
+     <div>
+      <h3 class="font-bold text-lg mb-4">Contact Info</h3>
+      <p class="opacity-70 mb-2">📞 0721 515 643 / 0723 781 851</p>
+      <p class="opacity-70 mb-2">📧 openroaddrivingschool@gmail.com</p>
+      <p class="opacity-70 text-sm">📍 Koigo Building, 1st Floor<br>
+       (Next to Kenra Women Office, KCB Road)</p>
+     </div>
+    </div>
+    <div class="border-t pt-6 text-center">
+     <p id="footer-text" class="opacity-70">© 2025 Open Road Driving School Londiani. All rights reserved.</p>
+    </div>
+   </div>
+  </footer>
+  <script src="js/script.js"></script>
+
+        
+    </body>
+   </html>
